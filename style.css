@@ -1,0 +1,63 @@
+body {
+            background-color: rgb(32, 32, 32);
+            /* background-color: white; */
+            color: white;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva,
+                Verdana, sans-serif;
+        }
+
+        .number {
+            display: flex;
+            gap: 20px;
+            font-size: 25px;
+
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .number p {
+            border: 1px solid rgba(0, 0, 0, 0.384);
+            height: 30px;
+            width: 80px;
+            padding-top: 6px;
+            border-radius: 10%;
+            box-shadow: 1px 1px 1px 1px rgb(65, 64, 64);
+            cursor: pointer;
+            transition: all 1ms linear;
+        }
+
+        .number p:hover {
+            transform: scale(1.04);
+        }
+
+        #shower {
+            height: 50px;
+            width: 350px;
+            border: 1px solid black;
+            font-size: 25px;
+            background-color: black;
+            box-shadow: 1px 1px 1px 3px rgb(65, 64, 64);
+            overflow-x: auto;
+        }
+
+        .calculator {
+            padding: 10px;
+            margin-left: 470px;
+            margin-top: 20px;
+            /* background-color: rgb(32, 32, 32); */
+            background-color: black;
+            text-align: center;
+            width: 370px;
+            height: 630px;
+            box-shadow: 1px 1px 1px 4px rgb(75, 74, 74);
+        }
+
+        .eval {
+            background-color: orange;
+        }
+
+        .opr {
+            color: rgb(0, 255, 0);
+        }
